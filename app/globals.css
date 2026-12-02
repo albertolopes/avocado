@@ -343,7 +343,14 @@ textarea {
 }
 
 .header__logo img {
-  margin-right: -8px;
+  width: clamp(120px, 14vw, 176px);
+  height: auto;
+  margin-right: 0;
+  flex-shrink: 0;
+}
+
+.header__logo--footer img {
+  width: 116px;
 }
 
 .header__logo span {

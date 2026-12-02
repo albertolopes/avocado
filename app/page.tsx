@@ -171,8 +171,7 @@ export default function HomePage() {
       <header className="header">
         <div className="container header__inner">
           <a href="#" className="header__logo">
-            <img src="/logo.png" alt="Avocado Logo" width={80} height={80} />
-            <span>Avocado</span>
+            <img className="brand-logo" src="/logo.png" alt="Avocado Tecnologia" />
           </a>
 
           <nav className="header__nav">
@@ -622,9 +621,8 @@ export default function HomePage() {
         <div className="container">
           <div className="footer__grid">
             <div>
-              <a href="#" className="header__logo">
-                <img src="/logo.png" alt="Avocado Logo" width={40} height={40} />
-                <span>Avocado</span>
+              <a href="#" className="header__logo header__logo--footer">
+                <img className="brand-logo brand-logo--footer" src="/logo.png" alt="Avocado Tecnologia" />
               </a>
               <p className="footer__brand-text">
                 Desenvolvimento de software premium para empresas inovadoras e startups modernas.
